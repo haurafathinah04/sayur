@@ -1,0 +1,6 @@
+[
+    {"nama": "Bayam", "latin": "Beta vulgaris", "imageId": "bayam"},
+    {"nama": "Brokoli", "latin": "Brassica oleracea", "imageId": "brokoli"},
+    {"nama": "Kangkung", "latin": "Ipomoea aquatica", "imageId": "kangkung"},
+    {"nama": "Sawi", "latin": "Brassica rapa", "imageId": "sawi"}
+]
